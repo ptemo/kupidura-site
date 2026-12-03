@@ -1,9 +1,5 @@
-POLSKA WERSJA DOMYŚLNA — KUPIDURA.MUSIC
+PRESS KIT — LINK DO GOOGLE DRIVE
 
-Rozpakuj archiwum w głównym katalogu repozytorium kupidura-site i zaakceptuj zastąpienie plików.
+Rozpakuj to archiwum w głównym katalogu repozytorium kupidura-site i zaakceptuj podmianę trzech plików index.html.
 
-Po zmianie adres główny kupidura.music otworzy polską wersję. Wersja angielska będzie pod /en/, a francuska pod /fr/. Dotychczasowe adresy /pl/ i /pl/about.html przekierują na nowe polskie adresy. Przełącznik języka ma kolejność PL / EN / FR.
-
-Archiwum zawiera także aktualne pliki bio do pobrania. W polskim bio tytuł cyklu brzmi „Sceny niedokończone”.
-
-Po rozpakowaniu przejrzyj zmiany w GitHub Desktop i zapisz je w repozytorium.
+Przycisk „Pobierz pełny press kit” w wersjach PL, EN i FR prowadzi teraz do pobrania paczki z Google Drive. W Google Drive ustaw dostęp ogólny „Każda osoba mająca link” (Wyświetlający), aby odwiedzający stronę mogli pobrać plik.
