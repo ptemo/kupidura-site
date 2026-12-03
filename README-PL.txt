@@ -1,5 +1,5 @@
-PRESS KIT — LINK DO GOOGLE DRIVE
+AKTUALIZACJA STRONY KUPIDURA.MUSIC
 
-Rozpakuj to archiwum w głównym katalogu repozytorium kupidura-site i zaakceptuj podmianę trzech plików index.html.
-
-Przycisk „Pobierz pełny press kit” w wersjach PL, EN i FR prowadzi teraz do pobrania paczki z Google Drive. W Google Drive ustaw dostęp ogólny „Każda osoba mająca link” (Wyświetlający), aby odwiedzający stronę mogli pobrać plik.
+Rozpakuj zawartość tego archiwum w głównym katalogu repozytorium kupidura-site i zaakceptuj zastąpienie trzech plików index.html.
+Archiwum zawiera strony główne PL, EN i FR oraz plik press-kit/kupidura-press-kit-full.zip.
+Po wgraniu zmian przycisk pełnego presskitu będzie pobierał paczkę bezpośrednio ze strony.
